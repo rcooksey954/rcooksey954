@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I’m Rory 👋
 
-<!--
-**rcooksey954/rcooksey954** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build brands, products, and growth systems at the intersection of business + tech.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I Do
+- VP, Brand & Business Development  
+- Focused on revenue growth, positioning, and partnerships  
+- Exploring AI, automation, and product-led growth  
+
+---
+
+## 🚀 What I'm Building
+- AI-powered go-to-market systems  
+- Scalable brand strategy frameworks  
+- Internal tools for sales + growth teams  
+
+---
+
+## 🧰 Tools & Stack
+- AI: ChatGPT, Claude  
+- Growth: HubSpot, Notion, Webflow  
+- Data: Analytics, dashboards  
+
+---
+
+## 📈 Projects
+- Growth Engine Framework  
+- AI Sales Assistant  
+- Brand Positioning Playbook  
+
+---
+
+## 🤝 Connect
+- LinkedIn: https://linkedin.com/in/YOURNAME  
+- Website: https://yourwebsite.com  
